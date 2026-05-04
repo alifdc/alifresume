@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alifvian Ditra Chandra | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f8f8f8;
+      color: #111;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 10%;
+      background: white;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      font-size: 20px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 10%;
+      background: white;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text h2 {
+      font-size: 48px;
+      font-weight: 700;
+    }
+
+    .hero-text p {
+      margin: 20px 0;
+      color: #555;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 6px;
+      margin-right: 10px;
+    }
+
+    .btn-primary {
+      background: #f4b400;
+      color: black;
+    }
+
+    .btn-secondary {
+      background: #eee;
+    }
+
+    .hero img {
+      width: 300px;
+      border-radius: 12px;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .card img {
+      width: 100%;
+    }
+
+    .card-body {
+      padding: 15px;
+    }
+
+    .contact {
+      background: #111;
+      color: white;
+    }
+
+    .contact input, .contact textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: black;
+      color: white;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>ALIFVIAN</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Portfolio</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Alifvian Ditra Chandra</h2>
+    <p>Video Editor & Content Creator yang fokus pada visual kreatif dan storytelling.</p>
+
+    <button class="btn btn-primary">Lihat Karya</button>
+    <button class="btn btn-secondary">Hubungi Saya</button>
+  </div>
+
+  <!-- GANTI FOTO DI SINI -->
+  <img src="foto.jpg" alt="Profile">
+</section>
+
+<section>
+  <h3 class="section-title">Video Project</h3>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200">
+      <div class="card-body">
+        <h4>Cinematic Video</h4>
+        <p>Video storytelling cinematic</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200">
+      <div class="card-body">
+        <h4>Promo Product</h4>
+        <p>Konten promosi brand</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h3 class="section-title">Design & Image</h3>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://via.placeholder.com/300">
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300">
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <h3 class="section-title">Contact</h3>
+
+  <input type="text" placeholder="Nama">
+  <input type="email" placeholder="Email">
+  <textarea placeholder="Pesan"></textarea>
+
+  <button class="btn btn-primary">Kirim</button>
+</section>
+
+<footer>
+  © 2026 Alifvian Ditra Chandra
+</footer>
+
+</body>
+</html>
